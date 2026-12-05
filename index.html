@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" data-page="index">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Secret Door · A Little World of Proma</title>
+  <meta name="description" content="A birthday surprise made with love, just for Proma.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFF9F6">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23F5DCE3' stroke='%23D8B77A' stroke-width='3'/%3E%3Cpath d='M32 46C14 34 18 20 27 20c4 0 5 3 5 4 0-1 1-4 5-4 9 0 13 14-5 26z' fill='%23E8A1B3'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&amp;family=Great+Vibes&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&amp;family=Poppins:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- auth.js runs first: it protects this page and redirects to index.html if the door has not been unlocked -->
+  <script src="js/auth.js"></script>
+</head>
+<body class="page-index">
+<canvas class="ambient" id="ambient" aria-hidden="true"></canvas>
+
+<main id="main">
+<div class="blobs" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="door-page">
+  <section class="door" id="door" aria-labelledby="door-title">
+    <div class="door__crest" aria-hidden="true"><svg class="lock-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.5" rx="2.4"/><path d="M8.2 11V8.2a3.8 3.8 0 0 1 7.6 0V11"/><circle cx="12" cy="15.6" r="1.1" fill="currentColor"/></svg><svg class="lock-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9.5" rx="2.4"/><path d="M8.2 11V8.2a3.8 3.8 0 0 1 7.4-1.3"/><circle cx="12" cy="15.6" r="1.1" fill="currentColor"/></svg></div>
+    <p class="eyebrow">A birthday surprise</p>
+    <h1 class="door__title" id="door-title">A Little World Made <em>Just For You</em></h1>
+    <p class="door__sub">Somewhere between all the ordinary days, you became my favorite part of life.</p>
+    <form class="door__form" id="door-form" novalidate autocomplete="off">
+      <label class="sr-only" for="secret">Secret word</label>
+      <div class="field">
+        <input id="secret" name="secret" type="password" placeholder="Enter the secret word..." autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="go" aria-describedby="door-msg">
+        <button class="field__toggle" type="button" aria-pressed="false" aria-label="Show the word"><svg class="eye-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.6 6.6A16.6 16.6 0 0 0 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4.3-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></button>
+      </div>
+      <button class="btn btn--primary btn--block" type="submit">Unlock Your Surprise ♡</button>
+      <p class="door__msg" id="door-msg" role="alert"></p>
+      <p class="door__hint" id="door-hint" hidden>A small hint: it&rsquo;s your own name, with HBD text.</p>
+    </form>
+    <p class="door__resume" hidden><a href="birthday.html">Already unlocked? Step back inside →</a></p>
+  </section>
+  <p class="door-credit">Made with love by Arnob</p>
+  <div class="light-burst" aria-hidden="true"></div>
+</div>
+<noscript><p style="position:relative;z-index:2;text-align:center;padding:1rem">This little world needs JavaScript to open its door. ♡</p></noscript>
+</main>
+
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

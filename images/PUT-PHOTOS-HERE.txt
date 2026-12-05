@@ -1,0 +1,3 @@
+Put Proma's six photographs in this folder.
+Name them exactly: proma-01.jpg ... proma-06.jpg
+See README.md > HOW TO ADD PROMA'S PHOTOGRAPHS
